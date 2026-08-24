@@ -5,7 +5,7 @@ import re
 import uuid
 from typing import Any
 
-from llama_stack_api import (
+from ogx_api import (
     ModerationObject,
     ModerationObjectResults,
     RunModerationRequest,
@@ -15,7 +15,7 @@ from llama_stack_api import (
     Shield,
     ShieldsProtocolPrivate,
 )
-from llama_stack_api.inference import (
+from ogx_api.inference import (
     OpenAIAssistantMessageParam,
     OpenAIDeveloperMessageParam,
     OpenAISystemMessageParam,

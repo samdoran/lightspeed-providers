@@ -2,8 +2,8 @@
 
 from typing import TYPE_CHECKING, Any
 
-from llama_stack.core.datatypes import AccessRule
-from llama_stack_api import Api
+from ogx.core.datatypes import AccessRule
+from ogx_api import Api
 
 from .config import LightspeedAgentsImplConfig
 
